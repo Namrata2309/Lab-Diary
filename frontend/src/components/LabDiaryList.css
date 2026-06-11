@@ -1,0 +1,135 @@
+/* =============================================
+   GMRT Lab Diary List — Stylesheet
+   ============================================= */
+
+/* ---- Page Wrapper ---- */
+.container {
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #eef2ff 0%, #f8fafc 45%, #f1f5f9 100%);
+  padding: 40px 16px;
+  font-family: "Manrope", "Segoe UI", system-ui, sans-serif;
+  color: #1e293b;
+}
+
+.container h1 {
+  font-size: 1.875rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+/* ---- Table Wrapper (horizontal scroll) ---- */
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: 12px;
+  border: 1px solid #dbe3f0;
+  background: linear-gradient(180deg, #ffffff 0%, #fbfdff 100%);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+/* ---- Table ---- */
+.lab-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+/* ---- Table Head ---- */
+.lab-table thead {
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+}
+
+.lab-table thead th {
+  padding: 12px 16px;
+  text-align: left;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: #cbd5f5;
+  white-space: nowrap;
+}
+
+/* ---- Table Body ---- */
+.lab-table tbody tr {
+  border-top: 1px solid #f1f5f9;
+  transition: background-color 0.12s ease;
+}
+
+.lab-table tbody tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+
+.lab-table tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+.lab-table tbody tr:hover {
+  background-color: #eef2ff;
+}
+
+/* ---- Table Cells ---- */
+.lab-table tbody td {
+  padding: 11px 16px;
+  color: #334155;
+  vertical-align: top;
+  line-height: 1.5;
+}
+
+/* ID column — monospace, muted */
+.lab-table tbody td:first-child {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #94a3b8;
+  white-space: nowrap;
+}
+
+/* Callsheet column — slightly bold */
+.lab-table tbody td:nth-child(2) {
+  font-weight: 500;
+  color: #0f172a;
+  white-space: nowrap;
+}
+
+/* System column */
+.lab-table tbody td:nth-child(3) {
+  white-space: nowrap;
+  color: #1e293b;
+}
+
+/* Subsystem, PIU, Unit, Component — optional/nullable */
+.lab-table tbody td:nth-child(4),
+.lab-table tbody td:nth-child(5),
+.lab-table tbody td:nth-child(6),
+.lab-table tbody td:nth-child(7) {
+  white-space: nowrap;
+  color: #64748b;
+}
+
+/* Long text columns: Failure, Investigation, Solution, Engineer Remark */
+.lab-table tbody td:nth-child(8),
+.lab-table tbody td:nth-child(9),
+.lab-table tbody td:nth-child(10),
+.lab-table tbody td:nth-child(11) {
+  max-width: 200px;
+  white-space: normal;
+  word-break: break-word;
+  color: #475569;
+}
+
+/* Date column */
+.lab-table tbody td:last-child {
+  white-space: nowrap;
+  font-size: 0.75rem;
+  color: #94a3b8;
+}
+
+/* ---- Empty State ---- */
+.lab-table tbody td[colspan] {
+  text-align: center;
+  padding: 48px 16px;
+  color: #94a3b8;
+  font-size: 0.875rem;
+}

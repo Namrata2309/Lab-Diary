@@ -1,0 +1,25 @@
+1,UNIT,Variable Gain Amplifier,VGA
+1,UNIT,Conversion Unit,CNV
+1,UNIT,Buffer Amplifier Unit,BUF
+
+2,UNIT,8-Way RF Switch,RFSW8
+2,UNIT,130-260 MHz Band Pass Filter,BPF130260
+2,UNIT,250-500 MHz Band Pass Filter,BPF250500
+
+3,UNIT,RF Switch Unit,RSW
+3,UNIT,Buffer Amplifier Unit,BFR
+3,UNIT,100 MHz Low Pass Filter,LPF100
+3,UNIT,200 MHz Low Pass Filter,LPF200
+3,UNIT,400 MHz Low Pass Filter,LPF400
+3,UNIT,Detector Unit,DDD
+
+4,UNIT,FSW Unit,FSW
+4,UNIT,Amplifier Unit,SAAD
+
+5,UNIT,Noise Cal Unit,NPA
+
+6,CARD,MCM Card,MCM
+6,CARD,IFC Card,IFC
+6,CARD,PWR Card,PWR
+
+7,UNIT,RF Distribution Circuit,RFD

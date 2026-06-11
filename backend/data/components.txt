@@ -1,0 +1,113 @@
+1,Capacitor,CAP
+1,Inductor,IND
+1,Resistor,RES
+1,Directional Coupler SYD-20-33+,U1
+1,2-Way Switch M3SWA-2-50DR,U2
+1,RF Amplifier Gali84+,U3
+1,Step Attenuator HMC472LP4,U4
+1,Power Splitter ADP-2-20,U5
+1,RF Power Detector ADL5513,U6
+1,Dual OP-Amp LM358AM,U7
+
+2,Capacitor,CAP
+2,Resistor,RES
+2,Inductor,IND
+2,2-Way Switch M3SWA-2-50DR,U1
+2,Mixer SYM-2500+,U3
+
+3,Capacitor,CAP
+3,Inductor,IND
+3,Resistor,RES
+3,RF Amplifier Gali6+,U1
+3,2-Way Switch M3SWA-2-50DR+,U2
+3,Directional Coupler PDC-20A-5+,U3
+3,Power Splitter PRSC-2050,U4
+3,RF Amplifier Gali84+,U5
+3,Buffer LMH6559,U7
+3,RF Power Detector ADL5513,U10
+3,Dual OP-Amp LM358AM,U11
+
+4,SP8T Switch w/ 3:8 Decoder HMC253QS24E,U1
+4,SMA Receptacle Connector,CON1
+
+5,Capacitor,CAP
+5,Inductor,IND
+
+6,Capacitor,CAP
+6,Inductor,IND
+
+7,Capacitor,CAP
+7,Resistor,RES
+7,Inductor,IND
+7,Amplifier Gali84+,U1
+7,4-Way RF Switch HMC241LP3,U2
+
+8,Capacitor,CAP
+8,Resistor,RES
+8,4-Way RF Switch HMC241LP3,U1
+8,Directional Coupler SYD-20-33+,U2
+8,Buffer Amplifier LMH6559,U3
+
+9,Capacitor,CAP
+9,Inductor,IND
+
+10,Capacitor,CAP
+10,Inductor,IND
+
+11,Capacitor,CAP
+11,Inductor,IND
+
+12,Capacitor,CAP
+12,Resistor,RES
+12,Directional Coupler PDC-20A-5+,U1
+12,Power Splitter ADP-2-20+,U2
+12,RF Power Detector ADL5513,U3
+12,Dual OP-Amp LM358AM,U8
+
+13,Capacitor,CAP
+13,Inductor,IND
+13,Resistor,RES
+13,NPN Transistor 2N2222,Q1
+13,LED,D1
+13,Freq Synthesiser Module,U1
+
+14,Capacitor,CAP
+14,Inductor,IND
+14,Resistor,RES
+14,2-Way Switch M3SWA-2-50DR,U1
+14,RF Amplifier SBB5089Z,U2
+14,Directional Coupler SYD-20-33+,U3
+14,Power Splitter ADP-2-20,U4
+
+15,Capacitor,CAP
+15,Inductor,IND
+15,Resistor,RES
+15,Noise Module NC2601,U1
+15,Power Splitter ADP-2-20+,U2
+15,Step Attenuator HMC472LP4,U3
+15,RF Amplifier SBA5089Z,U4
+15,2-Way Switch M3SWA-2-50DR+,U5
+15,Power Divider P8-08-454/2S,U6
+
+16,15-Pin D-Type Connector,CON1
+16,37-Pin D-Type Connector,CON2
+16,FRC Connector,CON3
+16,5-Pin DC Power Connector,CON4
+16,5mm LED,LED
+
+17,15-Pin D-Type Connector,CON1
+17,37-Pin D-Type Connector,CON2
+17,FRC Connector,CON3
+17,5-Pin DC Power Connector,CON4
+17,5mm LED,LED
+
+18,15-Pin D-Type Connector,CON1
+18,37-Pin D-Type Connector,CON2
+18,FRC Connector,CON3
+18,5-Pin DC Power Connector,CON4
+18,5mm LED,LED
+
+19,2-Way RF Divider ZFSC-2-2500-5+,U1
+19,4-Way RF Divider P4-11-413,U2
+19,Amplifier ZHL-42W,U3
+19,Amplifier SBA5089Z,U4

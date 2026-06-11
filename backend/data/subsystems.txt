@@ -1,0 +1,7 @@
+1,Analog Receiver Section,ARS
+1,RF Filter Section,RFS
+1,BB Filter Section,BBS
+1,LO Synthesizer Section,LSS
+1,Noise Calibration Section,NCS
+1,Control Monitor Section,CMS
+1,Reference Distribution Section,RDS

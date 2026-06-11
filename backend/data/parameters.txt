@@ -1,0 +1,20 @@
+1,Capacitance,pF
+1,Voltage,V
+
+2,Inductance,uH
+
+3,Resistance,Ohm
+
+4,Coupling,dB
+
+5,Switch State,NA
+
+6,Gain,dB
+
+7,Attenuation,dB
+
+8,Power Split,dB
+
+9,Power Detection,dBm
+
+10,Amplification,dB
