@@ -75,21 +75,20 @@ const LabDiaryForm = () => {
   // ================= LOAD DATA =================
 
   const loadCallsheets = async () => {
+  try {
+    const res = await API.get('/callsheets');
 
-    try {
-
-      const res = await API.get('/callsheets');
-
-      setCallsheets(res.data);
-
-    } catch (error) {
-
-      console.error(error);
-
+    if (res.data.success) {
+      setCallsheets(res.data.data);
+    } else {
+      setCallsheets([]);
     }
 
-  };
-
+  } catch (error) {
+    console.error(error);
+    setCallsheets([]);
+  }
+};
   const loadSystems = async () => {
 
     try {

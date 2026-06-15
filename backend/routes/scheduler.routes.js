@@ -1,15 +1,31 @@
 const express = require('express');
 const router = express.Router();
 
-const {
-  runNow
-} = require('../scripts/scheduler');
+let schedulerReady = false;
+let runNow = null;
+
+try {
+  const schedulerModule = require('../scripts/scheduler');
+  runNow = schedulerModule.runNow;
+  schedulerReady = true;
+} catch (error) {
+  console.warn('⚠️  Scheduler module not fully loaded:', error.message);
+  console.warn('   Run: npm install (to install Playwright and node-cron)\n');
+}
 
 // ========================================
 // MANUAL TRIGGER FOR SCRAPING
 // ========================================
 
-router.post('/callsheet-sync', async (req, res) => {
+const syncHandler = async (req, res) => {
+
+  if (!schedulerReady || !runNow) {
+    return res.status(503).json({
+      success: false,
+      message: 'Scheduler not initialized',
+      hint: 'Run "npm install" in the backend folder to install dependencies'
+    });
+  }
 
   try {
 
@@ -47,6 +63,10 @@ router.post('/callsheet-sync', async (req, res) => {
 
   }
 
-});
+};
+
+// Accept both GET and POST
+router.get('/callsheet-sync', syncHandler);
+router.post('/callsheet-sync', syncHandler);
 
 module.exports = router;
